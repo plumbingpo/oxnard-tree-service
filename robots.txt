@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oxnardtreeguys.com/sitemap.xml
